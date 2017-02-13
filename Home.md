@@ -20,7 +20,7 @@ Drapo написана на [Python 3](https://www.python.org/) с исполь�
 
 * сервер разработчика `./manage.py runserver`
 
-* с помощью веб-сервера (например, [nginx](https://nginx.org) или [Apache](https://apache.org). Подробные инструкции о том, как запустить Drapo c nginx, [[читайте здесь|Настройка Drapo, uwsgi и nginx]].
+* с помощью веб-сервера (например, [nginx](https://nginx.org) или [Apache](https://apache.org)). Подробные инструкции о том, как запустить Drapo c nginx, [[читайте здесь|Настройка Drapo, uwsgi и nginx]].
 
 ## Конфигурация
 
